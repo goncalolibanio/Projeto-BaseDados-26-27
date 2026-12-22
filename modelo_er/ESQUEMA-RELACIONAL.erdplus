@@ -1,0 +1,1826 @@
+{
+  "diagramType": 2,
+  "data": {
+    "nodes": [
+      {
+        "id": "3d551331-b4d3-4a5c-9014-153165fd6fce",
+        "type": "Table",
+        "position": {
+          "x": 350,
+          "y": 740
+        },
+        "data": {
+          "label": "EMPRESA",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "695869f6-1ce6-4299-af1a-8c163ef1cf67",
+              "name": "GLN",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "211124fb-2848-456a-866c-d5cf1852e7a8",
+              "name": "nome",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "2227febf-ef68-459e-a8f8-602c641cad72",
+              "name": "id_fiscal",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "7165c2c3-4272-4826-a384-7a3de3419ba3",
+              "name": "pais",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "d04717d7-150c-4582-84aa-1d594fd0a22a",
+              "name": "morada",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "6501eef3-1134-495d-832b-f86960df6bc1",
+              "name": "tipo",
+              "type": "INT",
+              "isPrimaryKey": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "83402008-63b0-4fff-890d-7c9123afd4be",
+        "type": "Table",
+        "position": {
+          "x": 1300,
+          "y": 2720
+        },
+        "data": {
+          "label": "LOJA",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "1ceb87ec-48ea-4e6a-8fb7-9baf712c1d1a",
+              "name": "codigo_interno",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "77ea4806-7343-4821-a135-7ae3fddf25d0",
+              "name": "nome_responsavel",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "15eb7e18-bbb7-4b53-b425-5ac9ff9d68fd",
+              "name": "cidade",
+              "type": "INT",
+              "isPrimaryKey": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "23f7c21c-8fc5-42db-b63d-5b30aaac5371",
+        "type": "Table",
+        "position": {
+          "x": 1300,
+          "y": 180
+        },
+        "data": {
+          "label": "PRODUTO",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "bee5f5db-d28f-46cf-b20f-1b007366d865",
+              "name": "EAN",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "3f7eabdb-da23-4a00-af4e-cb85ce422cf7",
+              "name": "nome",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "f5249106-3b1a-48b0-8cf9-11f1421dd13f",
+              "name": "categoria",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "3529e492-5073-460b-a3f4-879fe0660ec5",
+              "name": "descrição",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "d0f73961-2739-406b-98e0-ea83f2963c5c",
+              "name": "unidade_de_venda",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "1cc55689-e17d-4512-8609-db52c4bcb21b",
+              "name": "t_max",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "e636f45e-3ee5-4fd3-a411-ec018ee9d39e",
+              "name": "condi_conservacao",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "1beef1a8-32cb-4642-a597-d2a2ad960462",
+              "name": "t_min",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "b455760d-890d-4a0a-8c34-7c86eefad0b7",
+              "name": "validade_dias",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "9bb145be-6e44-4b14-9d97-d256a13f1296",
+              "name": "perecivel",
+              "type": "INT",
+              "isPrimaryKey": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "396e07ee-b569-4414-a58b-c485a373bace",
+        "type": "Table",
+        "position": {
+          "x": 1300,
+          "y": 740
+        },
+        "data": {
+          "label": "LOTE",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "83dfb500-52d5-429f-a838-22cd42d17b83",
+              "name": "cod_lote",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "6fc67078-2d88-4505-a87d-f0c565c47ca7",
+              "name": "data_prod",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "a040dd5b-dc1b-4df0-8596-25f963ce5d13",
+              "name": "data_validade",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "f793e7db-e85f-4f79-8a3c-67a6f5e79800",
+              "name": "quant_inicial",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "ac2d78e2-0b81-45c8-b739-5e5a86f96cfd",
+              "name": "origem_pais",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "e1617ae9-e6d3-4d36-8f73-8b50edc94329",
+              "name": "registado_em",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "2bf3de42-ff7c-4ab6-950c-dc93d3f614da",
+              "name": "fk_PRODUTO",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "977c49b5-9bc1-4743-a3bc-f2bd3ae6c885",
+                "sourceTableId": "23f7c21c-8fc5-42db-b63d-5b30aaac5371",
+                "columns": [
+                  {
+                    "id": "fk_bee5f5db-d28f-46cf-b20f-1b007366d865",
+                    "name": "EAN",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isOptional": false
+            },
+            {
+              "id": "96c65cc9-c798-465b-8799-e835a84fbaf6",
+              "name": "fk_EMPRESA",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "f40fc163-032a-40e0-a282-4b39dba16c06",
+                "sourceTableId": "3d551331-b4d3-4a5c-9014-153165fd6fce",
+                "columns": [
+                  {
+                    "id": "fk_695869f6-1ce6-4299-af1a-8c163ef1cf67",
+                    "name": "GLN",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isOptional": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 253
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "44978487-8540-4889-b1d1-b48005da5790",
+        "type": "Table",
+        "position": {
+          "x": 350,
+          "y": 180
+        },
+        "data": {
+          "label": "CERTIFICAçãO",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "b4a2638e-3a8d-4860-877d-171ae80bea4c",
+              "name": "designacao",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "268d246f-4576-4d38-9945-4cfd6d64cc23",
+              "name": "organismo_emissor",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "c2e6b572-5b34-441a-a4cc-b35b65c75315",
+              "name": "numero",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "c2035ee9-d26d-4893-be70-9ccdc88dd1f2",
+              "name": "data_val",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "e571478a-70bd-41e7-8aea-b4ecf56fee45",
+              "name": "id_certificacao",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "f4cd32fd-7a58-4847-9756-a3e67f209354",
+              "name": "fk_EMPRESA",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "02d11276-b23e-4c1e-8fb3-c7768db59093",
+                "sourceTableId": "3d551331-b4d3-4a5c-9014-153165fd6fce",
+                "columns": [
+                  {
+                    "id": "fk_695869f6-1ce6-4299-af1a-8c163ef1cf67",
+                    "name": "GLN",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isOptional": true
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 203
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "e2143178-b64c-45c7-963d-14c1154c9762",
+        "type": "Table",
+        "position": {
+          "x": 350,
+          "y": 1520
+        },
+        "data": {
+          "label": "UTILIZADOR",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "ab59f66f-bf48-4db6-ba87-3e8532abb244",
+              "name": "id_user",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "e3f60273-a6f7-436c-aea3-9b470f09571f",
+              "name": "hash_pp",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "1c03bc4b-e4fd-449a-b53c-2c16452bb8d4",
+              "name": "perfil",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "a8989eed-a218-47f8-882a-eb11ffa0c917",
+              "name": "notifica_alertas_alta",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "6b7bfeb2-1a78-4550-b906-3e362fcd4b53",
+              "name": "fk_EMPRESA",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "65223d2f-2674-4e27-bd0c-26c3d771aa09",
+                "sourceTableId": "3d551331-b4d3-4a5c-9014-153165fd6fce",
+                "columns": [
+                  {
+                    "id": "fk_695869f6-1ce6-4299-af1a-8c163ef1cf67",
+                    "name": "GLN",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isOptional": true
+            },
+            {
+              "id": "5b48e1e2-2e78-41f3-88cc-ee20e0b85006",
+              "name": "fk_LOJA",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "15157211-f0ca-4dd3-a756-39ddccc6f513",
+                "sourceTableId": "83402008-63b0-4fff-890d-7c9123afd4be",
+                "columns": [
+                  {
+                    "id": "fk_1ceb87ec-48ea-4e6a-8fb7-9baf712c1d1a",
+                    "name": "codigo_interno",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isOptional": true
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 203
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "90bbcb30-98fe-4a01-80b5-2bc37098f3e8",
+        "type": "Table",
+        "position": {
+          "x": 1300,
+          "y": 1520
+        },
+        "data": {
+          "label": "EVENTO",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "e9eea72d-5325-4b54-9fa0-94e2511090fd",
+              "name": "idevento",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "5a7bd834-2a70-4337-9c33-fe0c07ab3322",
+              "name": "tipo",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "af868dbc-4fd8-431e-8060-e4ad18b05077",
+              "name": "data_hora",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "8fb51cc5-0844-47c0-b7a6-3e0f0cfc5d93",
+              "name": "local",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "2618d097-8a24-4ed5-aa2f-20803a03aaff",
+              "name": "latitude",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "90786c49-6407-4d45-b8ce-b0d44367f565",
+              "name": "longitude",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "ee437e92-d7b3-4d19-992e-3ca0f6d9a4df",
+              "name": "temperatura",
+              "type": "INT",
+              "isPrimaryKey": false,
+              "isOptional": true
+            },
+            {
+              "id": "0c5e15b9-2f98-48fa-bac2-8358edf28c40",
+              "name": "origem_transporte",
+              "type": "INT",
+              "isPrimaryKey": false,
+              "isOptional": true
+            },
+            {
+              "id": "5f56ea42-bee1-4f1e-a810-7c6404efbad3",
+              "name": "destino_transporte",
+              "type": "INT",
+              "isPrimaryKey": false,
+              "isOptional": true
+            },
+            {
+              "id": "fdf38dbe-c88e-4480-aa17-a197d3aa47ec",
+              "name": "motivo_correcao",
+              "type": "INT",
+              "isPrimaryKey": false,
+              "isOptional": true
+            },
+            {
+              "id": "79cca1fb-4f7b-43bb-9171-77b9b2741c24",
+              "name": "observacoes",
+              "type": "INT",
+              "isPrimaryKey": false,
+              "isOptional": true
+            },
+            {
+              "id": "ab1cb4cd-eb35-4cf3-a9f2-ac99ea6c3af4",
+              "name": "ordem_no_lote",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "2938a6c3-41d7-4973-93ee-e9faee6f614a",
+              "name": "fk_LOTE",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "04f74a27-cd8e-42ed-b566-3a8a76ed1eb9",
+                "sourceTableId": "396e07ee-b569-4414-a58b-c485a373bace",
+                "columns": [
+                  {
+                    "id": "fk_83dfb500-52d5-429f-a838-22cd42d17b83",
+                    "name": "cod_lote",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isOptional": false
+            },
+            {
+              "id": "74b01690-7ee2-4f31-a2a4-8cad16d304e0",
+              "name": "fk_EMPRESA",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "2e320d05-41f2-4be6-a80d-cd3691f8f5f8",
+                "sourceTableId": "3d551331-b4d3-4a5c-9014-153165fd6fce",
+                "columns": [
+                  {
+                    "id": "fk_695869f6-1ce6-4299-af1a-8c163ef1cf67",
+                    "name": "GLN",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isOptional": true
+            },
+            {
+              "id": "808ac705-47e4-49aa-b748-3ac26affdf23",
+              "name": "fk_UTILIZADOR",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "05e15e79-cf89-483a-8e34-8bb7a9415c93",
+                "sourceTableId": "e2143178-b64c-45c7-963d-14c1154c9762",
+                "columns": [
+                  {
+                    "id": "fk_ab59f66f-bf48-4db6-ba87-3e8532abb244",
+                    "name": "id_user",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isOptional": false
+            },
+            {
+              "id": "9965f246-aeaa-4ba5-be88-e4f4cd7cdfae",
+              "name": "fk_BLOCO",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "343c09a6-cd4a-427a-9304-3a4fd60089cf",
+                "sourceTableId": "ec72d586-e63c-4474-b01d-d1bbfd16b633",
+                "columns": [
+                  {
+                    "id": "fk_c16c0d7e-d711-4f0c-b3c3-51b8cbc0a0ea",
+                    "name": "idbloco",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isOptional": false
+            },
+            {
+              "id": "4bf899f6-66cd-43e7-a121-2cbc8ab2dd05",
+              "name": "fk_EVENTO",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "7e346683-519a-423a-b15d-cd5031f0fe4c",
+                "sourceTableId": "90bbcb30-98fe-4a01-80b5-2bc37098f3e8",
+                "columns": [
+                  {
+                    "id": "fk_e9eea72d-5325-4b54-9fa0-94e2511090fd",
+                    "name": "idevento",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isOptional": true
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 478
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "738f9c2f-0fbf-402e-8313-1a0dc2f808a6",
+        "type": "Table",
+        "position": {
+          "x": 2350,
+          "y": 2210
+        },
+        "data": {
+          "label": "DOCUMENTO",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "9951ed06-3b1d-463c-891e-5c7414ba1c24",
+              "name": "tipo",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "13b21506-fb96-4d85-a7a3-82b1eac8fc12",
+              "name": "ref",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "0c4ab344-cddf-4d43-a0f0-cb4ed4031fa6",
+              "name": "data_emissao",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "aa42845c-e679-4c6e-8d03-02e5e49daa56",
+              "name": "entidade_emissora",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "9bd1be00-6733-43f8-9263-fcbddfcbdcb2",
+              "name": "hash_ficheiro",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "ebb5562d-2eca-4087-8e03-82af71b9b463",
+              "name": "id_documento",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "fcf82d5d-33a4-43ff-a103-52226108cfe9",
+        "type": "Table",
+        "position": {
+          "x": -260,
+          "y": 460
+        },
+        "data": {
+          "label": "VENDA",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "aecbc43f-aa08-49dc-aa82-202d8bc651fb",
+              "name": "quantidade",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "dd4a43fa-84bf-48aa-af36-0e4f7dc99f7e",
+              "name": "preco_un",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "d771d5d1-170b-4d5b-9522-76e23382a8e0",
+              "name": "fk_LOJA",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "d4917663-f111-447e-b010-85f20b06d3f4",
+                "sourceTableId": "83402008-63b0-4fff-890d-7c9123afd4be",
+                "columns": [
+                  {
+                    "id": "fk_1ceb87ec-48ea-4e6a-8fb7-9baf712c1d1a",
+                    "name": "codigo_interno",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isOptional": false
+            },
+            {
+              "id": "086a8334-e2d7-484f-9e1f-4e7788ef0344",
+              "name": "fk_EVENTO",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "70f7a642-3ff7-4843-b968-3396556b709b",
+                "sourceTableId": "90bbcb30-98fe-4a01-80b5-2bc37098f3e8",
+                "columns": [
+                  {
+                    "id": "fk_e9eea72d-5325-4b54-9fa0-94e2511090fd",
+                    "name": "idevento",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isPrimaryKey": true,
+              "isOptional": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 153
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "ec72d586-e63c-4474-b01d-d1bbfd16b633",
+        "type": "Table",
+        "position": {
+          "x": 2180,
+          "y": 1520
+        },
+        "data": {
+          "label": "BLOCO",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "c16c0d7e-d711-4f0c-b3c3-51b8cbc0a0ea",
+              "name": "idbloco",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "771401ed-90fc-4417-b7de-35d8b6769482",
+              "name": "hash_ant",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "7c613a17-c93f-4e3c-8488-31d4cc0d3b07",
+              "name": "hash_atual",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "794deb71-d201-4663-8973-571ad85c4e07",
+              "name": "valor_alea",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "68d24a1c-638d-482a-9be2-2a979231fd17",
+              "name": "data_hora",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "5602b2ee-3147-427b-9628-863c8a7ce402",
+              "name": "fk_LOTE",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "27e37a9d-ed4d-4128-9f18-a8206bff2659",
+                "sourceTableId": "396e07ee-b569-4414-a58b-c485a373bace",
+                "columns": [
+                  {
+                    "id": "fk_83dfb500-52d5-429f-a838-22cd42d17b83",
+                    "name": "cod_lote",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isOptional": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 203
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "2ee9cac0-76c8-412f-afae-b8c2bbdec4af",
+        "type": "Table",
+        "position": {
+          "x": 350,
+          "y": 2280
+        },
+        "data": {
+          "label": "PEDIDOVALIDAçãO",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "585508e3-5915-459f-81d9-c957ca6ef40a",
+              "name": "data_hora",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "6f58c1e3-5f3d-4b1b-9e68-f50ee8004b2b",
+              "name": "ambito",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "39247355-e0cf-4dfb-97a0-45498853c914",
+              "name": "id_pedido",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "5275581e-698b-4e5b-b07f-d868a69ced62",
+              "name": "fk_UTILIZADOR",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "59ce9da3-bb02-442a-bad5-efc7ba68729b",
+                "sourceTableId": "e2143178-b64c-45c7-963d-14c1154c9762",
+                "columns": [
+                  {
+                    "id": "fk_ab59f66f-bf48-4db6-ba87-3e8532abb244",
+                    "name": "id_user",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isOptional": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 153
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "01780935-b46d-43d2-a960-c7a734a8ee24",
+        "type": "Table",
+        "position": {
+          "x": 2180,
+          "y": 740
+        },
+        "data": {
+          "label": "ALERTA",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "787dbe33-cede-40fa-b58d-99d56ec8f407",
+              "name": "data_hora",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "666d0e35-d58c-46c8-ab9c-dd182a086b8a",
+              "name": "prioridade",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "7c07ac83-b05b-412a-982e-a1bcdbc80fe4",
+              "name": "gravidade",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "6e8d7280-2a48-4031-a527-ea1647cffc01",
+              "name": "motivo",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "3e0f5e97-a2b5-4861-a42b-fce5163850e5",
+              "name": "id_alerta",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "487ea8f8-27f6-4a23-8b7a-961ae7092b19",
+              "name": "fk_LOTE",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "24f0c562-e83b-4816-b6f0-d95da32ae81c",
+                "sourceTableId": "396e07ee-b569-4414-a58b-c485a373bace",
+                "columns": [
+                  {
+                    "id": "fk_83dfb500-52d5-429f-a838-22cd42d17b83",
+                    "name": "cod_lote",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isOptional": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 203
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "36488906-5f9d-4674-9b60-4646eb019b2c",
+        "type": "Table",
+        "position": {
+          "x": 900,
+          "y": 2280
+        },
+        "data": {
+          "label": "RESULTADOVALIDAçãO",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "a95078ac-d102-4660-9604-a58b2f120cfb",
+              "name": "resultado",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "dad7e493-afda-4504-9999-0170bcf8dad5",
+              "name": "ponto_falha",
+              "type": "INT",
+              "isPrimaryKey": false,
+              "isOptional": true
+            },
+            {
+              "id": "c9be3b20-b6ea-4905-bee1-5a5cfffe252e",
+              "name": "id_resultado",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "902da9b6-7b31-48f2-965a-b2dab58e45dd",
+              "name": "fk_PEDIDOVALIDAçãO",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "2a0385a6-906e-48b8-83e3-fb86bb7221f2",
+                "sourceTableId": "2ee9cac0-76c8-412f-afae-b8c2bbdec4af",
+                "columns": [
+                  {
+                    "id": "fk_39247355-e0cf-4dfb-97a0-45498853c914",
+                    "name": "id_pedido",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isOptional": false
+            },
+            {
+              "id": "343e1a41-c49d-46b2-ba48-5820d505e31c",
+              "name": "fk_LOTE",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "d38ec046-8023-42ba-81b1-d96bab9166b0",
+                "sourceTableId": "396e07ee-b569-4414-a58b-c485a373bace",
+                "columns": [
+                  {
+                    "id": "fk_83dfb500-52d5-429f-a838-22cd42d17b83",
+                    "name": "cod_lote",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isOptional": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 178
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "1ac29441-8fa8-45d9-b5e3-4b0d1bdd6ee0",
+        "type": "Table",
+        "position": {
+          "x": 260,
+          "y": 460
+        },
+        "data": {
+          "label": "RECEçãOEMLOJA",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "f1064614-5b35-4136-b67a-cb23fb7cc73c",
+              "name": "quant_recebida",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "f9d88122-1fd8-4d86-9886-fa1a8a0f5a85",
+              "name": "fk_LOJA",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "e72ab980-f1e6-4da7-bb89-f0a0a07c1764",
+                "sourceTableId": "83402008-63b0-4fff-890d-7c9123afd4be",
+                "columns": [
+                  {
+                    "id": "fk_1ceb87ec-48ea-4e6a-8fb7-9baf712c1d1a",
+                    "name": "codigo_interno",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isOptional": false
+            },
+            {
+              "id": "36bfd891-14a4-47ec-8948-96b27dd5c9d2",
+              "name": "fk_EVENTO",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "f88e0118-2d0f-4a6c-a3fe-08c3a20d1050",
+                "sourceTableId": "90bbcb30-98fe-4a01-80b5-2bc37098f3e8",
+                "columns": [
+                  {
+                    "id": "fk_e9eea72d-5325-4b54-9fa0-94e2511090fd",
+                    "name": "idevento",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isPrimaryKey": true,
+              "isOptional": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 128
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "aa393bce-6c49-4c5c-85c0-838e63c72457",
+        "type": "Table",
+        "position": {
+          "x": 2180,
+          "y": 180
+        },
+        "data": {
+          "label": "HISTóRICOLOTE",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "68143438-449b-4307-8a66-a4c6feff1b23",
+              "name": "id_mudanca",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "db5662e5-922e-487a-9845-514e7937d185",
+              "name": "estado",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "ce2073cb-649f-4d81-ae46-b4a77795cb5c",
+              "name": "data_hora",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "0d71344e-c86a-4752-b360-e9cb2e8ceeca",
+              "name": "fk_LOTE",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "048002c2-4bef-48a9-a274-8678c5dfdcb1",
+                "sourceTableId": "396e07ee-b569-4414-a58b-c485a373bace",
+                "columns": [
+                  {
+                    "id": "fk_83dfb500-52d5-429f-a838-22cd42d17b83",
+                    "name": "cod_lote",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isOptional": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 153
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "9e5c5fef-b609-4e2d-8c99-8094aaddd5ec",
+        "type": "Table",
+        "position": {
+          "x": 2950,
+          "y": 740
+        },
+        "data": {
+          "label": "HISTóRICOALERTA",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "29b76ec0-21ba-4291-ac22-bba36a8f19ef",
+              "name": "id_mudanca",
+              "type": "INT",
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "4ff8a11a-89c7-4858-8441-cb5cb24e3aef",
+              "name": "estado",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "931c5fd3-73e8-435c-95d1-668c939d42fa",
+              "name": "data_hora",
+              "type": "INT",
+              "isPrimaryKey": false
+            },
+            {
+              "id": "2fa56b6b-2228-4573-a58f-8d4c7b0ba075",
+              "name": "fk_ALERTA",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "da5ae70d-bf9b-4a01-9bd5-afcafe745c63",
+                "sourceTableId": "01780935-b46d-43d2-a960-c7a734a8ee24",
+                "columns": [
+                  {
+                    "id": "fk_3e0f5e97-a2b5-4861-a42b-fce5163850e5",
+                    "name": "id_alerta",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isOptional": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 153
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "a9dfacef-ed07-4a72-9b0f-6bc9a125d89e",
+        "type": "Table",
+        "position": {
+          "x": 1825,
+          "y": 1865
+        },
+        "data": {
+          "label": "ACOMPANHADO_POR",
+          "isConnectable": false,
+          "columns": [
+            {
+              "id": "3138709d-c0d5-4049-8c35-64279e533ddc",
+              "name": "fk_EVENTO",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "07d7e9bc-c6b7-48a6-a1d5-4e9e1ed624ab",
+                "sourceTableId": "90bbcb30-98fe-4a01-80b5-2bc37098f3e8",
+                "columns": [
+                  {
+                    "id": "fk_e9eea72d-5325-4b54-9fa0-94e2511090fd",
+                    "name": "idevento",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "18ac13a5-d89b-4623-afa2-e2ce6c73f27e",
+              "name": "fk_DOCUMENTO",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "1289c50b-765b-4691-a2a2-b6b057c11c14",
+                "sourceTableId": "738f9c2f-0fbf-402e-8313-1a0dc2f808a6",
+                "columns": [
+                  {
+                    "id": "fk_ebb5562d-2eca-4087-8e03-82af71b9b463",
+                    "name": "id_documento",
+                    "type": "INT"
+                  }
+                ]
+              },
+              "isPrimaryKey": true,
+              "isOptional": false
+            }
+          ],
+          "numberOfGroups": 0,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 194,
+          "height": 103
+        },
+        "selected": false,
+        "dragging": false
+      }
+    ],
+    "edges": [
+      {
+        "id": "23f7c21c-8fc5-42db-b63d-5b30aaac5371->396e07ee-b569-4414-a58b-c485a373bace_977c49b5-9bc1-4743-a3bc-f2bd3ae6c885",
+        "type": "Relational",
+        "source": "23f7c21c-8fc5-42db-b63d-5b30aaac5371",
+        "targetHandle": "foreign-key-handle-977c49b5-9bc1-4743-a3bc-f2bd3ae6c885",
+        "target": "396e07ee-b569-4414-a58b-c485a373bace",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "977c49b5-9bc1-4743-a3bc-f2bd3ae6c885",
+            "sourceTableId": "23f7c21c-8fc5-42db-b63d-5b30aaac5371",
+            "columns": [
+              {
+                "id": "fk_bee5f5db-d28f-46cf-b20f-1b007366d865",
+                "name": "EAN",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "3d551331-b4d3-4a5c-9014-153165fd6fce->396e07ee-b569-4414-a58b-c485a373bace_f40fc163-032a-40e0-a282-4b39dba16c06",
+        "type": "Relational",
+        "source": "3d551331-b4d3-4a5c-9014-153165fd6fce",
+        "targetHandle": "foreign-key-handle-f40fc163-032a-40e0-a282-4b39dba16c06",
+        "target": "396e07ee-b569-4414-a58b-c485a373bace",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "f40fc163-032a-40e0-a282-4b39dba16c06",
+            "sourceTableId": "3d551331-b4d3-4a5c-9014-153165fd6fce",
+            "columns": [
+              {
+                "id": "fk_695869f6-1ce6-4299-af1a-8c163ef1cf67",
+                "name": "GLN",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "3d551331-b4d3-4a5c-9014-153165fd6fce->44978487-8540-4889-b1d1-b48005da5790_02d11276-b23e-4c1e-8fb3-c7768db59093",
+        "type": "Relational",
+        "source": "3d551331-b4d3-4a5c-9014-153165fd6fce",
+        "targetHandle": "foreign-key-handle-02d11276-b23e-4c1e-8fb3-c7768db59093",
+        "target": "44978487-8540-4889-b1d1-b48005da5790",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "02d11276-b23e-4c1e-8fb3-c7768db59093",
+            "sourceTableId": "3d551331-b4d3-4a5c-9014-153165fd6fce",
+            "columns": [
+              {
+                "id": "fk_695869f6-1ce6-4299-af1a-8c163ef1cf67",
+                "name": "GLN",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "3d551331-b4d3-4a5c-9014-153165fd6fce->e2143178-b64c-45c7-963d-14c1154c9762_65223d2f-2674-4e27-bd0c-26c3d771aa09",
+        "type": "Relational",
+        "source": "3d551331-b4d3-4a5c-9014-153165fd6fce",
+        "targetHandle": "foreign-key-handle-65223d2f-2674-4e27-bd0c-26c3d771aa09",
+        "target": "e2143178-b64c-45c7-963d-14c1154c9762",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "65223d2f-2674-4e27-bd0c-26c3d771aa09",
+            "sourceTableId": "3d551331-b4d3-4a5c-9014-153165fd6fce",
+            "columns": [
+              {
+                "id": "fk_695869f6-1ce6-4299-af1a-8c163ef1cf67",
+                "name": "GLN",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "83402008-63b0-4fff-890d-7c9123afd4be->e2143178-b64c-45c7-963d-14c1154c9762_15157211-f0ca-4dd3-a756-39ddccc6f513",
+        "type": "Relational",
+        "source": "83402008-63b0-4fff-890d-7c9123afd4be",
+        "targetHandle": "foreign-key-handle-15157211-f0ca-4dd3-a756-39ddccc6f513",
+        "target": "e2143178-b64c-45c7-963d-14c1154c9762",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "15157211-f0ca-4dd3-a756-39ddccc6f513",
+            "sourceTableId": "83402008-63b0-4fff-890d-7c9123afd4be",
+            "columns": [
+              {
+                "id": "fk_1ceb87ec-48ea-4e6a-8fb7-9baf712c1d1a",
+                "name": "codigo_interno",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "396e07ee-b569-4414-a58b-c485a373bace->90bbcb30-98fe-4a01-80b5-2bc37098f3e8_04f74a27-cd8e-42ed-b566-3a8a76ed1eb9",
+        "type": "Relational",
+        "source": "396e07ee-b569-4414-a58b-c485a373bace",
+        "targetHandle": "foreign-key-handle-04f74a27-cd8e-42ed-b566-3a8a76ed1eb9",
+        "target": "90bbcb30-98fe-4a01-80b5-2bc37098f3e8",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "04f74a27-cd8e-42ed-b566-3a8a76ed1eb9",
+            "sourceTableId": "396e07ee-b569-4414-a58b-c485a373bace",
+            "columns": [
+              {
+                "id": "fk_83dfb500-52d5-429f-a838-22cd42d17b83",
+                "name": "cod_lote",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "3d551331-b4d3-4a5c-9014-153165fd6fce->90bbcb30-98fe-4a01-80b5-2bc37098f3e8_2e320d05-41f2-4be6-a80d-cd3691f8f5f8",
+        "type": "Relational",
+        "source": "3d551331-b4d3-4a5c-9014-153165fd6fce",
+        "targetHandle": "foreign-key-handle-2e320d05-41f2-4be6-a80d-cd3691f8f5f8",
+        "target": "90bbcb30-98fe-4a01-80b5-2bc37098f3e8",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "2e320d05-41f2-4be6-a80d-cd3691f8f5f8",
+            "sourceTableId": "3d551331-b4d3-4a5c-9014-153165fd6fce",
+            "columns": [
+              {
+                "id": "fk_695869f6-1ce6-4299-af1a-8c163ef1cf67",
+                "name": "GLN",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "e2143178-b64c-45c7-963d-14c1154c9762->90bbcb30-98fe-4a01-80b5-2bc37098f3e8_05e15e79-cf89-483a-8e34-8bb7a9415c93",
+        "type": "Relational",
+        "source": "e2143178-b64c-45c7-963d-14c1154c9762",
+        "targetHandle": "foreign-key-handle-05e15e79-cf89-483a-8e34-8bb7a9415c93",
+        "target": "90bbcb30-98fe-4a01-80b5-2bc37098f3e8",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "05e15e79-cf89-483a-8e34-8bb7a9415c93",
+            "sourceTableId": "e2143178-b64c-45c7-963d-14c1154c9762",
+            "columns": [
+              {
+                "id": "fk_ab59f66f-bf48-4db6-ba87-3e8532abb244",
+                "name": "id_user",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "ec72d586-e63c-4474-b01d-d1bbfd16b633->90bbcb30-98fe-4a01-80b5-2bc37098f3e8_343c09a6-cd4a-427a-9304-3a4fd60089cf",
+        "type": "Relational",
+        "source": "ec72d586-e63c-4474-b01d-d1bbfd16b633",
+        "targetHandle": "foreign-key-handle-343c09a6-cd4a-427a-9304-3a4fd60089cf",
+        "target": "90bbcb30-98fe-4a01-80b5-2bc37098f3e8",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "343c09a6-cd4a-427a-9304-3a4fd60089cf",
+            "sourceTableId": "ec72d586-e63c-4474-b01d-d1bbfd16b633",
+            "columns": [
+              {
+                "id": "fk_c16c0d7e-d711-4f0c-b3c3-51b8cbc0a0ea",
+                "name": "idbloco",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "90bbcb30-98fe-4a01-80b5-2bc37098f3e8->90bbcb30-98fe-4a01-80b5-2bc37098f3e8_7e346683-519a-423a-b15d-cd5031f0fe4c",
+        "type": "Relational",
+        "source": "90bbcb30-98fe-4a01-80b5-2bc37098f3e8",
+        "targetHandle": "foreign-key-handle-7e346683-519a-423a-b15d-cd5031f0fe4c",
+        "target": "90bbcb30-98fe-4a01-80b5-2bc37098f3e8",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "7e346683-519a-423a-b15d-cd5031f0fe4c",
+            "sourceTableId": "90bbcb30-98fe-4a01-80b5-2bc37098f3e8",
+            "columns": [
+              {
+                "id": "fk_e9eea72d-5325-4b54-9fa0-94e2511090fd",
+                "name": "idevento",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "83402008-63b0-4fff-890d-7c9123afd4be->fcf82d5d-33a4-43ff-a103-52226108cfe9_d4917663-f111-447e-b010-85f20b06d3f4",
+        "type": "Relational",
+        "source": "83402008-63b0-4fff-890d-7c9123afd4be",
+        "targetHandle": "foreign-key-handle-d4917663-f111-447e-b010-85f20b06d3f4",
+        "target": "fcf82d5d-33a4-43ff-a103-52226108cfe9",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "d4917663-f111-447e-b010-85f20b06d3f4",
+            "sourceTableId": "83402008-63b0-4fff-890d-7c9123afd4be",
+            "columns": [
+              {
+                "id": "fk_1ceb87ec-48ea-4e6a-8fb7-9baf712c1d1a",
+                "name": "codigo_interno",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "90bbcb30-98fe-4a01-80b5-2bc37098f3e8->fcf82d5d-33a4-43ff-a103-52226108cfe9_70f7a642-3ff7-4843-b968-3396556b709b",
+        "type": "Relational",
+        "source": "90bbcb30-98fe-4a01-80b5-2bc37098f3e8",
+        "targetHandle": "foreign-key-handle-70f7a642-3ff7-4843-b968-3396556b709b",
+        "target": "fcf82d5d-33a4-43ff-a103-52226108cfe9",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "70f7a642-3ff7-4843-b968-3396556b709b",
+            "sourceTableId": "90bbcb30-98fe-4a01-80b5-2bc37098f3e8",
+            "columns": [
+              {
+                "id": "fk_e9eea72d-5325-4b54-9fa0-94e2511090fd",
+                "name": "idevento",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "396e07ee-b569-4414-a58b-c485a373bace->ec72d586-e63c-4474-b01d-d1bbfd16b633_27e37a9d-ed4d-4128-9f18-a8206bff2659",
+        "type": "Relational",
+        "source": "396e07ee-b569-4414-a58b-c485a373bace",
+        "targetHandle": "foreign-key-handle-27e37a9d-ed4d-4128-9f18-a8206bff2659",
+        "target": "ec72d586-e63c-4474-b01d-d1bbfd16b633",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "27e37a9d-ed4d-4128-9f18-a8206bff2659",
+            "sourceTableId": "396e07ee-b569-4414-a58b-c485a373bace",
+            "columns": [
+              {
+                "id": "fk_83dfb500-52d5-429f-a838-22cd42d17b83",
+                "name": "cod_lote",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "e2143178-b64c-45c7-963d-14c1154c9762->2ee9cac0-76c8-412f-afae-b8c2bbdec4af_59ce9da3-bb02-442a-bad5-efc7ba68729b",
+        "type": "Relational",
+        "source": "e2143178-b64c-45c7-963d-14c1154c9762",
+        "targetHandle": "foreign-key-handle-59ce9da3-bb02-442a-bad5-efc7ba68729b",
+        "target": "2ee9cac0-76c8-412f-afae-b8c2bbdec4af",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "59ce9da3-bb02-442a-bad5-efc7ba68729b",
+            "sourceTableId": "e2143178-b64c-45c7-963d-14c1154c9762",
+            "columns": [
+              {
+                "id": "fk_ab59f66f-bf48-4db6-ba87-3e8532abb244",
+                "name": "id_user",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "396e07ee-b569-4414-a58b-c485a373bace->01780935-b46d-43d2-a960-c7a734a8ee24_24f0c562-e83b-4816-b6f0-d95da32ae81c",
+        "type": "Relational",
+        "source": "396e07ee-b569-4414-a58b-c485a373bace",
+        "targetHandle": "foreign-key-handle-24f0c562-e83b-4816-b6f0-d95da32ae81c",
+        "target": "01780935-b46d-43d2-a960-c7a734a8ee24",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "24f0c562-e83b-4816-b6f0-d95da32ae81c",
+            "sourceTableId": "396e07ee-b569-4414-a58b-c485a373bace",
+            "columns": [
+              {
+                "id": "fk_83dfb500-52d5-429f-a838-22cd42d17b83",
+                "name": "cod_lote",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "2ee9cac0-76c8-412f-afae-b8c2bbdec4af->36488906-5f9d-4674-9b60-4646eb019b2c_2a0385a6-906e-48b8-83e3-fb86bb7221f2",
+        "type": "Relational",
+        "source": "2ee9cac0-76c8-412f-afae-b8c2bbdec4af",
+        "targetHandle": "foreign-key-handle-2a0385a6-906e-48b8-83e3-fb86bb7221f2",
+        "target": "36488906-5f9d-4674-9b60-4646eb019b2c",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "2a0385a6-906e-48b8-83e3-fb86bb7221f2",
+            "sourceTableId": "2ee9cac0-76c8-412f-afae-b8c2bbdec4af",
+            "columns": [
+              {
+                "id": "fk_39247355-e0cf-4dfb-97a0-45498853c914",
+                "name": "id_pedido",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "396e07ee-b569-4414-a58b-c485a373bace->36488906-5f9d-4674-9b60-4646eb019b2c_d38ec046-8023-42ba-81b1-d96bab9166b0",
+        "type": "Relational",
+        "source": "396e07ee-b569-4414-a58b-c485a373bace",
+        "targetHandle": "foreign-key-handle-d38ec046-8023-42ba-81b1-d96bab9166b0",
+        "target": "36488906-5f9d-4674-9b60-4646eb019b2c",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "d38ec046-8023-42ba-81b1-d96bab9166b0",
+            "sourceTableId": "396e07ee-b569-4414-a58b-c485a373bace",
+            "columns": [
+              {
+                "id": "fk_83dfb500-52d5-429f-a838-22cd42d17b83",
+                "name": "cod_lote",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "83402008-63b0-4fff-890d-7c9123afd4be->1ac29441-8fa8-45d9-b5e3-4b0d1bdd6ee0_e72ab980-f1e6-4da7-bb89-f0a0a07c1764",
+        "type": "Relational",
+        "source": "83402008-63b0-4fff-890d-7c9123afd4be",
+        "targetHandle": "foreign-key-handle-e72ab980-f1e6-4da7-bb89-f0a0a07c1764",
+        "target": "1ac29441-8fa8-45d9-b5e3-4b0d1bdd6ee0",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "e72ab980-f1e6-4da7-bb89-f0a0a07c1764",
+            "sourceTableId": "83402008-63b0-4fff-890d-7c9123afd4be",
+            "columns": [
+              {
+                "id": "fk_1ceb87ec-48ea-4e6a-8fb7-9baf712c1d1a",
+                "name": "codigo_interno",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "90bbcb30-98fe-4a01-80b5-2bc37098f3e8->1ac29441-8fa8-45d9-b5e3-4b0d1bdd6ee0_f88e0118-2d0f-4a6c-a3fe-08c3a20d1050",
+        "type": "Relational",
+        "source": "90bbcb30-98fe-4a01-80b5-2bc37098f3e8",
+        "targetHandle": "foreign-key-handle-f88e0118-2d0f-4a6c-a3fe-08c3a20d1050",
+        "target": "1ac29441-8fa8-45d9-b5e3-4b0d1bdd6ee0",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "f88e0118-2d0f-4a6c-a3fe-08c3a20d1050",
+            "sourceTableId": "90bbcb30-98fe-4a01-80b5-2bc37098f3e8",
+            "columns": [
+              {
+                "id": "fk_e9eea72d-5325-4b54-9fa0-94e2511090fd",
+                "name": "idevento",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "396e07ee-b569-4414-a58b-c485a373bace->aa393bce-6c49-4c5c-85c0-838e63c72457_048002c2-4bef-48a9-a274-8678c5dfdcb1",
+        "type": "Relational",
+        "source": "396e07ee-b569-4414-a58b-c485a373bace",
+        "targetHandle": "foreign-key-handle-048002c2-4bef-48a9-a274-8678c5dfdcb1",
+        "target": "aa393bce-6c49-4c5c-85c0-838e63c72457",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "048002c2-4bef-48a9-a274-8678c5dfdcb1",
+            "sourceTableId": "396e07ee-b569-4414-a58b-c485a373bace",
+            "columns": [
+              {
+                "id": "fk_83dfb500-52d5-429f-a838-22cd42d17b83",
+                "name": "cod_lote",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "01780935-b46d-43d2-a960-c7a734a8ee24->9e5c5fef-b609-4e2d-8c99-8094aaddd5ec_da5ae70d-bf9b-4a01-9bd5-afcafe745c63",
+        "type": "Relational",
+        "source": "01780935-b46d-43d2-a960-c7a734a8ee24",
+        "targetHandle": "foreign-key-handle-da5ae70d-bf9b-4a01-9bd5-afcafe745c63",
+        "target": "9e5c5fef-b609-4e2d-8c99-8094aaddd5ec",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "da5ae70d-bf9b-4a01-9bd5-afcafe745c63",
+            "sourceTableId": "01780935-b46d-43d2-a960-c7a734a8ee24",
+            "columns": [
+              {
+                "id": "fk_3e0f5e97-a2b5-4861-a42b-fce5163850e5",
+                "name": "id_alerta",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "90bbcb30-98fe-4a01-80b5-2bc37098f3e8->a9dfacef-ed07-4a72-9b0f-6bc9a125d89e_07d7e9bc-c6b7-48a6-a1d5-4e9e1ed624ab",
+        "type": "Relational",
+        "source": "90bbcb30-98fe-4a01-80b5-2bc37098f3e8",
+        "targetHandle": "foreign-key-handle-07d7e9bc-c6b7-48a6-a1d5-4e9e1ed624ab",
+        "target": "a9dfacef-ed07-4a72-9b0f-6bc9a125d89e",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "07d7e9bc-c6b7-48a6-a1d5-4e9e1ed624ab",
+            "sourceTableId": "90bbcb30-98fe-4a01-80b5-2bc37098f3e8",
+            "columns": [
+              {
+                "id": "fk_e9eea72d-5325-4b54-9fa0-94e2511090fd",
+                "name": "idevento",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "738f9c2f-0fbf-402e-8313-1a0dc2f808a6->a9dfacef-ed07-4a72-9b0f-6bc9a125d89e_1289c50b-765b-4691-a2a2-b6b057c11c14",
+        "type": "Relational",
+        "source": "738f9c2f-0fbf-402e-8313-1a0dc2f808a6",
+        "targetHandle": "foreign-key-handle-1289c50b-765b-4691-a2a2-b6b057c11c14",
+        "target": "a9dfacef-ed07-4a72-9b0f-6bc9a125d89e",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "1289c50b-765b-4691-a2a2-b6b057c11c14",
+            "sourceTableId": "738f9c2f-0fbf-402e-8313-1a0dc2f808a6",
+            "columns": [
+              {
+                "id": "fk_ebb5562d-2eca-4087-8e03-82af71b9b463",
+                "name": "id_documento",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "viewport": {
+      "x": 172.32329831062543,
+      "y": 80.7548726456472,
+      "zoom": 0.500228237760105
+    }
+  },
+  "name": "TP-DER-revisto-Relational Schema (1)",
+  "folder": {
+    "name": "Diagrams",
+    "folderType": 1,
+    "depth": 0,
+    "id": 478234
+  },
+  "id": 783844,
+  "updatedAtTimestamp": 1797602620
+}
