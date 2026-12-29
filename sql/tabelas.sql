@@ -166,6 +166,7 @@ CREATE TABLE BLOCO
   cod_lote VARCHAR(30) NOT NULL,
   idevento INT NOT NULL UNIQUE,
 
+  FOREIGN KEY (cod_lote) REFERENCES LOTE(cod_lote),
   FOREIGN KEY (idevento) REFERENCES EVENTO(idevento)
 );
 
@@ -303,4 +304,4 @@ CREATE TABLE ACOMPANHADO_POR
 
   FOREIGN KEY (idevento) REFERENCES EVENTO(idevento),
   FOREIGN KEY (id_documento) REFERENCES DOCUMENTO(id_documento)
-);
+); 
