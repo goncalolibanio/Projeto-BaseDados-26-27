@@ -48,11 +48,15 @@ BEGIN
     FROM UTILIZADOR
     WHERE id_user = @id_user
       AND (
-        (perfil = 'Operador' AND GLN = @GLN)
-        OR
-        (perfil = 'Gestor' AND codigo_interno = @codigo_interno)
+          username = ORIGINAL_LOGIN()
+          OR IS_SRVROLEMEMBER('sysadmin') = 1
       )
-  )
+      AND (
+          (perfil = 'Operador' AND GLN = @GLN)
+          OR
+          (perfil = 'Gestor' AND codigo_interno = @codigo_interno)
+      )
+)
     THROW 50104, 'Utilizador sem permissao para registar este evento.', 1;
 
   -- Verificar se a correção pertence ao mesmo lote

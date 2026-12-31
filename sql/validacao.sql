@@ -98,6 +98,7 @@ BEGIN
 END;
 GO
 
+
 CREATE OR ALTER PROCEDURE dbo.SP_ValidarLote
   @cod_lote VARCHAR(30),
   @id_user INT
@@ -110,12 +111,16 @@ BEGIN
   DECLARE @resultado VARCHAR(20);
   DECLARE @ponto_falha INT;
 
-  -- Verificar permissoes
+  -- Verificar permissoes e identidade do utilizador
   IF NOT EXISTS (
     SELECT 1
     FROM UTILIZADOR
     WHERE id_user = @id_user
       AND perfil IN ('Administrador', 'Consumidor')
+      AND (
+        username = ORIGINAL_LOGIN()
+        OR IS_SRVROLEMEMBER('sysadmin') = 1
+      )
   )
     THROW 50302, 'Utilizador sem permissao para validar cadeias.', 1;
 
@@ -176,12 +181,16 @@ BEGIN
   DECLARE @resultado VARCHAR(20);
   DECLARE @ponto_falha INT;
 
-  -- Apenas administradores podem validar todas as cadeias
+  -- Verificar permissoes e identidade do administrador
   IF NOT EXISTS (
     SELECT 1
     FROM UTILIZADOR
     WHERE id_user = @id_user
       AND perfil = 'Administrador'
+      AND (
+        username = ORIGINAL_LOGIN()
+        OR IS_SRVROLEMEMBER('sysadmin') = 1
+      )
   )
     THROW 50303, 'Validacao global reservada a administradores.', 1;
 

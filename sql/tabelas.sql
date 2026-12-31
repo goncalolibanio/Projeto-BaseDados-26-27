@@ -238,7 +238,6 @@ CREATE TABLE RESULTADOVALIDACAO
 
   FOREIGN KEY (id_pedido) REFERENCES PEDIDOVALIDACAO(id_pedido),
   FOREIGN KEY (cod_lote) REFERENCES LOTE(cod_lote),
-  FOREIGN KEY (ponto_falha) REFERENCES BLOCO(idbloco),
 
   CONSTRAINT UQ_ResultadoValidacao UNIQUE (id_pedido, cod_lote),
 
