@@ -39,7 +39,7 @@ GO
 
 
 CREATE OR ALTER VIEW dbo.VW_UtilizadorAutenticado AS
-SELECT id_user, username, hash_pp, perfil
+SELECT id_user, username, hash_pp, perfil, GLN, codigo_interno
 FROM dbo.UTILIZADOR
 WHERE username = ORIGINAL_LOGIN();
 GO

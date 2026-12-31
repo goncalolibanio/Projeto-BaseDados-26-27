@@ -69,10 +69,17 @@ BEGIN
       SELECT 1
       FROM EVENTO
       WHERE idevento = @id_evento_corrigido
-        AND cod_lote = @cod_lote
-    )
-      THROW 50106, 'Evento corrigido inexistente ou de outro lote.', 1;
+          AND cod_lote = @cod_lote
+          AND (
+              GLN = @GLN
+              OR codigo_interno = @codigo_interno
+          )
+      )
+      THROW 50106, 'Evento corrigido inexistente, de outro lote ou de outra entidade.', 1;
   END;
+
+  IF @tipo = 'Venda' AND @GLN IS NOT NULL
+    THROW 50111, 'Venda reservada a gestores de loja.', 1;
 
   -- Verificar origem e destino do transporte
   IF @tipo = 'Transporte'

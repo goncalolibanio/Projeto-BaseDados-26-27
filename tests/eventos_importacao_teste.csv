@@ -1,0 +1,3 @@
+codigo_lote;ordem;tipo_evento;data_hora;gln_entidade;localizacao;latitude;longitude;temperatura;documento_tipo;documento_ref;ordem_corrigida;observacoes
+LIC-TESTE-001;3;Armazenamento;2027-01-01T10:00:00;3007735517732;Armazem de teste;-18.15;49.40;3.00;;;;Teste CSV
+LIC-TESTE-001;4;Embalamento;2027-01-01T11:00:00;3007735517732;Armazem de teste;-18.15;49.40;3.00;;;;Teste CSV

@@ -16,8 +16,6 @@ OUTER APPLY (
 ) R;
 GO
 
-SELECT * FROM dbo.VW_EstadoCadeias;
-
 CREATE OR ALTER VIEW dbo.VW_RastreabilidadeLotes AS
 SELECT L.cod_lote, L.EAN, P.nome, L.origem_pais,
        L.data_prod, L.data_validade
